@@ -30,7 +30,7 @@
 | 原始目录 | `Python/11Blockchain-FinalProject-SupplyChainFinancialPlatform` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonBlockchainFinalProjectSupplyChainFinancialPlatform`](https://github.com/YuZhangWang/PythonBlockchainFinalProjectSupplyChainFinancialPlatform) |
-| 配套博客 | [Blockchain Final Project Supply Chain Financial Platform](https://yuzhang.wang/project-python-blockchain-final-project-supply-chain-financial-platform/) |
+| 配套博客 | [Blockchain Final Project Supply Chain Financial Platform](https://yuzhang.wang/291-python-blockchain-final-project-supply-chain-financial-platform/) |
 
 ## 目录结构
 
@@ -166,7 +166,7 @@ Invoke the backend on-demand, and check an expected hash result,
 
 ## 相关文章
 
-- 博客文章：[Blockchain Final Project Supply Chain Financial Platform](https://yuzhang.wang/project-python-blockchain-final-project-supply-chain-financial-platform/)
+- 博客文章：[Blockchain Final Project Supply Chain Financial Platform](https://yuzhang.wang/291-python-blockchain-final-project-supply-chain-financial-platform/)
 - GitHub 仓库：[PythonBlockchainFinalProjectSupplyChainFinancialPlatform](https://github.com/YuZhangWang/PythonBlockchainFinalProjectSupplyChainFinancialPlatform)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
