@@ -36,6 +36,10 @@
 
 ```text
 .gitignore
+backend/
+  Loan_contract_flask_backend.py
+contracts/
+  Loan.sol
 Loan_UI/
   Loan_UI/
   Loan_UI.xcodeproj/
@@ -57,34 +61,25 @@ Loan_UI/
     ViewController.h
   Loan_UITests/
   Loan_UIUITests/
-  Pods/
-    AFNetworking/
-    Headers/
-    Masonry/
-    Pods.xcodeproj/
-    Target Support Files/
-python-sdk/
-  .travis.yml
-  ...
 ```
 
 主要入口：
 
-- `python-sdk/eth_hash/main.py`
-- `python-sdk/eth_keys/main.py`
-- `python-sdk/eth_keys/backends/native/main.py`
-- `python-sdk/hexbytes/main.py`
+- `backend/Loan_contract_flask_backend.py`
+- `contracts/Loan.sol`
+- `Loan_UI/Loan_UI.xcodeproj`
 
 ## 快速开始
+
+FISCO BCOS Python SDK 与 CocoaPods 依赖树属于第三方组件，没有复制进本仓库。复现时应从对应官方项目安装依赖，再使用这里的业务后端、智能合约和 iOS 工程源码。
 
 ```powershell
 py -3 -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python "python-sdk/eth_hash/main.py"
+python "backend/Loan_contract_flask_backend.py"
 ```
 
-若项目只使用标准库，可以跳过 `pip install`。Web 项目启动后需要在浏览器访问对应本地端口。
+iOS 端进入 `Loan_UI` 后先执行 `pod install`，再打开生成的 `.xcworkspace`。Python 后端需要本地可用的 FISCO BCOS 节点、合约 ABI 和 SDK 配置。
 
 ## 核心设计
 

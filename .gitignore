@@ -15,3 +15,6 @@ cmake-build-*/
 *.dll
 *.class
 .env
+python-sdk/
+Loan_UI/Pods/
+Loan_UI/Podfile.lock
