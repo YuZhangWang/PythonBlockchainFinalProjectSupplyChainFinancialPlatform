@@ -15,7 +15,7 @@
 ## 项目亮点
 
 - 保留原始问题意图，同时以当前的工程标准补充入口、依赖和验证说明。
-- 代码规模为 **192 个源码/配置文件、约 15516 行有效代码**，适合直接阅读和二次练习。
+- 代码规模为 **38 个源码/配置文件、约 2122 行有效代码**，适合直接阅读和二次练习。
 - 核心主题是 **代码实践**，涉及 程序设计 中的 输入、状态、处理步骤和输出之间的关系。
 - 个人作者水印已覆盖 **0 个文本文件**；新增的 README、构建文件和忽略规则不计入原始水印统计。
 - 已加入可独立使用的 `.gitignore` 和构建说明，避免把本地 IDE、缓存、资源和二进制产物一起提交。
@@ -26,7 +26,7 @@
 | --- | --- |
 | 分类 | Python学习笔记 |
 | 主要语言 | Python |
-| 源码规模 | 15516 行 |
+| 源码规模 | 2122 行 |
 | 原始目录 | `Python/11Blockchain-FinalProject-SupplyChainFinancialPlatform` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonBlockchainFinalProjectSupplyChainFinancialPlatform`](https://github.com/YuZhangWang/PythonBlockchainFinalProjectSupplyChainFinancialPlatform) |
